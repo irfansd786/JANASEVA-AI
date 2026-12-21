@@ -1,0 +1,382 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: #176b43;
+  --color-primary-dark: #0e4f32;
+  --color-primary-light: #e8f5ed;
+  --color-surface: #ffffff;
+  --color-bg: #fcfbfc;
+  --color-ink: #172033;
+  --color-ink-secondary: #64748b;
+  --color-border: #e5e7eb;
+  --color-critical: #dc2626;
+  --color-warning: #d97706;
+  --color-info: #2563eb;
+  --text-scale: 1;
+}
+
+html.dark {
+  --color-surface: #111827;
+  --color-bg: #0b1120;
+  --color-ink: #f1f5f9;
+  --color-ink-secondary: #94a3b8;
+  --color-border: #1e293b;
+  color-scheme: dark;
+}
+
+html.dark body,
+html.dark .app-shell {
+  background-color: #0b1120 !important;
+  color: #f1f5f9;
+}
+
+html.dark .text-\[\#176B43\] {
+  color: #34d399;
+}
+
+/* Crisp greeting & brand logo visibility in dark mode */
+html.dark .hero-greeting {
+  color: #f8fafc !important;
+}
+
+html.dark .brand-logo-bg {
+  fill: rgba(52, 211, 153, 0.16) !important;
+}
+
+html.dark .brand-logo-hand {
+  fill: #e2f5ec !important;
+}
+
+html.dark .brand-logo-stroke {
+  stroke: #6ee7b7 !important;
+}
+
+html.dark .brand-logo-title {
+  color: #f8fafc !important;
+}
+
+html.dark .brand-logo-accent {
+  color: #34d399 !important;
+}
+
+html.dark .hero-family-img {
+  opacity: 0.25;
+  filter: brightness(0.92);
+}
+
+/* Smooth dark-mode surface adaptation across citizen pages */
+html.dark header,
+html.dark footer {
+  background-color: #0f172a !important;
+  border-color: #1e293b !important;
+}
+
+html.dark .bg-white,
+html.dark .bg-\[\#FFFFFF\] {
+  background-color: #111827 !important;
+}
+
+html.dark .bg-\[\#F7F9F8\],
+html.dark .bg-\[\#F8FAFC\],
+html.dark .bg-\[\#FAFBFC\],
+html.dark .bg-\[\#FCFBFC\],
+html.dark .bg-\[\#F1F5F3\],
+html.dark .bg-\[\#F5F4F5\] {
+  background-color: #0b1120 !important;
+}
+
+html.dark .bg-\[\#E8F5ED\],
+html.dark .bg-\[\#E8F5ED\]\/60 {
+  background-color: rgba(16, 185, 129, 0.14) !important;
+}
+
+html.dark .bg-white\/95 {
+  background-color: rgba(17, 24, 39, 0.94) !important;
+}
+
+html.dark .border-\[\#E2E8F0\],
+html.dark .border-\[\#CBD5E1\],
+html.dark .border-\[\#E5E7EB\],
+html.dark .divide-\[\#E2E8F0\] > :not([hidden]) ~ :not([hidden]),
+html.dark .divide-\[\#F1F5F3\] > :not([hidden]) ~ :not([hidden]) {
+  border-color: #1e293b !important;
+}
+
+html.dark .text-\[\#172033\],
+html.dark .text-\[\#334155\] {
+  color: #f1f5f9 !important;
+}
+
+html.dark .text-\[\#0E4F32\] {
+  color: #6ee7b7 !important;
+}
+
+html.dark .text-\[\#475569\],
+html.dark .text-\[\#64748B\] {
+  color: #94a3b8 !important;
+}
+
+html.dark .bg-blue-50,
+html.dark .bg-amber-50,
+html.dark .bg-red-50,
+html.dark .bg-red-50\/70,
+html.dark .bg-rose-50,
+html.dark .bg-emerald-50,
+html.dark .bg-teal-50,
+html.dark .bg-indigo-50,
+html.dark .bg-slate-100 {
+  background-color: #1e293b !important;
+}
+
+html.dark .recharts-cartesian-grid line {
+  stroke: #1e293b !important;
+}
+
+html.dark .recharts-default-tooltip {
+  background-color: #0f172a !important;
+  border-color: #334155 !important;
+  color: #f1f5f9 !important;
+}
+
+html.dark .maplibregl-popup-content {
+  background-color: #111827 !important;
+  color: #f1f5f9 !important;
+  border: 1px solid #334155;
+}
+
+html.dark .maplibregl-popup-tip {
+  border-top-color: #111827 !important;
+}
+
+html.dark input,
+html.dark select,
+html.dark textarea {
+  background-color: #0f172a;
+  color: #f1f5f9;
+  border-color: #334155;
+}
+
+html.dark tr:hover {
+  background-color: #1e293b !important;
+}
+
+html {
+  font-size: calc(16px * var(--text-scale));
+  scroll-behavior: auto;
+  -webkit-tap-highlight-color: transparent;
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+  overscroll-behavior: none;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100%;
+  overscroll-behavior: none;
+  font-family:
+    'Plus Jakarta Sans',
+    'Inter',
+    'Noto Sans Telugu',
+    'Noto Sans Devanagari',
+    'Noto Sans Tamil',
+    'Noto Sans Kannada',
+    'Noto Sans Malayalam',
+    'Noto Sans Bengali',
+    'Noto Sans Gujarati',
+    'Noto Sans Gurmukhi',
+    'Noto Sans Oriya',
+    'Noto Sans Arabic',
+    system-ui,
+    sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-ink);
+  overflow-x: clip;
+  line-height: 1.55;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+/* Uniform fixed sizing for all filter inputs/selects across portals */
+select,
+input[type='date'] {
+  min-height: 40px;
+}
+
+/* Regional scripts get slightly taller line heights for legibility */
+html[lang='te'] body,
+html[lang='hi'] body,
+html[lang='ta'] body,
+html[lang='kn'] body,
+html[lang='ml'] body,
+html[lang='bn'] body,
+html[lang='mr'] body,
+html[lang='gu'] body,
+html[lang='pa'] body,
+html[lang='or'] body,
+html[lang='ur'] body,
+html[lang='as'] body {
+  line-height: 1.68;
+}
+
+/* High contrast accessibility mode */
+html.high-contrast {
+  --color-bg: #ffffff;
+  --color-ink: #000000;
+  --color-ink-secondary: #1e293b;
+  --color-border: #0f172a;
+  --color-primary: #0a4d2c;
+  --color-primary-dark: #06311c;
+}
+
+html.high-contrast body {
+  background: #ffffff;
+  color: #000000;
+}
+
+html.high-contrast button,
+html.high-contrast a,
+html.high-contrast input,
+html.high-contrast select,
+html.high-contrast textarea {
+  border-color: #0f172a !important;
+}
+
+html.reduced-motion *,
+html.reduced-motion *::before,
+html.reduced-motion *::after {
+  animation-duration: 0.001ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.001ms !important;
+  scroll-behavior: auto !important;
+}
+
+/* Keyboard focus visibility */
+:focus-visible {
+  outline: 3px solid #2563eb;
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+/* Screen-reader skip link */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0.75rem;
+  z-index: 1000;
+  background: #0e4f32;
+  color: #ffffff;
+  padding: 0.75rem 1.25rem;
+  border-radius: 0.75rem;
+  font-weight: 600;
+}
+.skip-link:focus {
+  left: 0.75rem;
+}
+
+/* Hide visible scrollbars globally while preserving smooth scrolling */
+html,
+body,
+* {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar,
+*::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+/* Safe area padding for mobile bottom nav */
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+/* Print-friendly styles for acknowledgements & admin PDF reports */
+@media print {
+  .no-print,
+  aside,
+  nav.mobile-bottom-nav {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  .print-card {
+    box-shadow: none !important;
+    border: 1px solid #cbd5e1 !important;
+    break-inside: avoid;
+  }
+}
+
+/* MapLibre clean container */
+.maplibregl-map {
+  font-family: inherit;
+}
+.maplibregl-popup-content {
+  border-radius: 14px !important;
+  padding: 12px 14px !important;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.14) !important;
+}
+
+/* Citizen-friendly text sizing utility */
+.citizen-body {
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+@media (min-width: 768px) {
+  .citizen-body {
+    font-size: 1.125rem;
+  }
+}
+
+/* Minimum 48px touch target helper */
+.touch-target {
+  min-height: 48px;
+  min-width: 48px;
+}
+
+@keyframes pulse-ring {
+  0% {
+    transform: scale(0.92);
+    opacity: 0.7;
+  }
+  70% {
+    transform: scale(1.22);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.22);
+    opacity: 0;
+  }
+}
+
+.animate-pulse-ring {
+  animation: pulse-ring 1.6s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Hide scrollbars on horizontal filter chips */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+dist/
+
+# Environment & secrets (NEVER commit)
+.env
+.env.local
+.env.*.local
+
+# Logs & temp
+*.log
+.DS_Store
